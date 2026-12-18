@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>เฉลยแบบทดสอบก่อนเรียน ED 28312</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@500;600&family=Sarabun:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0e1a22);--ink:light-dark(#14212b,#e6eef3);--mut:light-dark(#5b6b77,#9fb1bd);
+--band:light-dark(#0f4c5c,#0a3540);--card:light-dark(#f4f8f9,#15252f);--line:light-dark(#d5e0e4,#2a3d49);
+--ok:light-dark(#127a4a,#4cd390);--okbg:light-dark(#e3f5ec,#123a2a);--bad:light-dark(#b3261e,#ff8a80);
+--acc:#f2a541;--cell:light-dark(#ffffff,#1b2d38);--hd:light-dark(#e9eef1,#22394a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Sarabun,"TH Sarabun New",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Kanit,Sarabun,sans-serif;font-weight:600;line-height:1.15;margin:0}
+code,.mono{font-family:ui-monospace,Consolas,Menlo,monospace;font-size:.86em;overflow-wrap:anywhere}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+header{background:var(--band);color:#fff;padding:36px 0 30px}
+header h1{font-size:clamp(30px,5vw,46px)}
+header p{margin:8px 0 0;color:#cfe3e8;max-width:62ch}
+.grid{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:6px;margin-top:22px;max-width:640px}
+.grid a{display:block;text-align:center;text-decoration:none;color:#fff;background:rgba(255,255,255,.1);border-radius:8px;padding:4px 0;line-height:1.2}
+.grid a b{display:block;font-size:22px;color:var(--acc);font-family:Kanit,sans-serif}
+.grid a small{font-size:13px;color:#cfe3e8}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;gap:8px;align-items:center;overflow-x:auto;padding-block:8px}
+.bar a{flex:none;color:var(--ink);text-decoration:none;font-size:15px;padding:6px 10px;border-radius:999px;background:var(--card)}
+.bar button{margin-left:auto;flex:none}
+button{font:600 15px Sarabun,sans-serif;border:0;border-radius:10px;padding:10px 14px;min-height:44px;cursor:pointer;background:var(--band);color:#fff}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+section.part{padding:30px 0 6px}
+section.part>h2{font-size:clamp(24px,3.4vw,32px);margin-bottom:4px}
+section.part>p{color:var(--mut);margin:0 0 14px}
+.q{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:22px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin:14px 0;scroll-margin-top:70px}
+@media(max-width:820px){.q{grid-template-columns:minmax(0,1fr)}}
+.q h3{font-size:19px;display:flex;gap:10px;align-items:baseline}
+.q h3 span{flex:none;background:var(--band);color:#fff;border-radius:8px;padding:0 9px;font-size:17px}
+.q h3 em{font-style:normal;font-family:Sarabun,sans-serif;font-weight:600;font-size:17px}
+ol.opt{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:6px}
+ol.opt li{padding:6px 10px;border-radius:9px;border:1px solid var(--line);background:var(--cell)}
+ol.opt li b{margin-right:6px}
+.show ol.opt li.ok{background:var(--okbg);border-color:var(--ok);font-weight:600}
+.show ol.opt li.ok::after{content:"  ✓ คำตอบที่ถูก";color:var(--ok);font-size:14px}
+.why{margin-top:12px;padding:10px 12px;border-left:4px solid var(--acc);background:var(--cell);border-radius:0 10px 10px 0}
+.fig{background:var(--cell);border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:10px;justify-content:center}
+.fig .cap{font-size:14px;color:var(--mut);text-align:center}
+.reveal{display:none}
+.hide .why,.hide .fig{display:none}.hide .reveal{display:inline-block;margin-top:12px}
+table.xl{border-collapse:collapse;font-size:14px;width:100%;font-family:Sarabun,sans-serif}
+table.xl th,table.xl td{border:1px solid var(--line);padding:3px 7px;text-align:center}
+table.xl th{background:var(--hd);font-weight:600;color:var(--mut)}
+table.xl td.h{background:var(--okbg);font-weight:700;color:var(--ok)}
+table.xl td.g{color:var(--mut)}
+.fx{display:flex;gap:8px;align-items:center;font-size:14px;border:1px solid var(--line);border-radius:6px;padding:4px 8px;background:var(--bg)}
+.fx i{font-style:italic;font-weight:700;color:var(--mut)}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center;font-size:15px}
+.flow div{padding:6px 10px;border-radius:9px;border:1px solid var(--line);background:var(--bg)}
+.flow .y{border-color:var(--ok);background:var(--okbg);font-weight:700}
+.flow .n{color:var(--mut);text-decoration:line-through}
+.hb{display:grid;grid-template-columns:7em minmax(0,1fr) 3.5em;gap:8px;align-items:center;font-size:15px}
+.hb .t{height:22px;background:var(--hd);border-radius:6px;overflow:hidden}
+.hb .t i{display:block;height:100%;background:var(--band)}
+.big{font:600 26px Kanit,sans-serif;text-align:center}
+.big small{font:400 15px Sarabun,sans-serif;color:var(--mut)}
+svg text{font-family:Sarabun,sans-serif;fill:var(--ink)}
+.prev h1,.prev h2,.prev h3,.prev h4,.prev h5,.prev h6{font-family:Georgia,serif;margin:0;font-weight:700;color:var(--ink)}
+.prev{display:grid;gap:2px}.prev div{display:flex;gap:10px;align-items:baseline}.prev code{flex:none;width:3.6em;color:var(--mut)}
+.tree{font-size:15px;line-height:1.7}
+.url{font:600 15px ui-monospace,Consolas,monospace;display:flex;flex-wrap:wrap;justify-content:center}
+.url span{padding:4px 6px;border-radius:6px}
+.lbl{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;font-size:14px;color:var(--mut)}
+.chips{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.chips div{border:1px solid var(--line);border-radius:10px;padding:6px 12px;text-align:center;background:var(--bg);font-size:14px}
+.chips b{display:block;font:600 22px Kanit,sans-serif}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.box{border:1px solid var(--line);border-radius:10px;padding:10px;background:var(--bg);font-size:15px}
+.box.y{border-color:var(--ok);background:var(--okbg)}
+.box h4{margin:0 0 4px;font-size:15px}
+.tex{font-size:22px;text-align:center}
+.rows{display:grid;gap:6px}
+.rows div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;align-items:center;border:1px solid var(--line);border-radius:9px;padding:6px 10px;background:var(--bg)}
+.rows div.y{border-color:var(--ok);background:var(--okbg)}
+.rows .r{text-align:center;font-size:20px}
+.file{font:14px/1.7 ui-monospace,Consolas,monospace;border-radius:10px;overflow:hidden;border:1px solid var(--line)}
+.file div{padding:2px 10px}
+.file .pre{background:var(--okbg)}
+.file .tag{float:right;font-family:Sarabun,sans-serif;color:var(--ok);font-weight:700}
+input[type=range]{width:100%;accent-color:var(--band);min-height:44px}
+.back{display:inline-block;color:#cfe3e8;text-decoration:none;font-size:15px;margin-bottom:10px}.back:hover{color:#fff;text-decoration:underline}
+footer{padding:30px 0 50px;color:var(--mut);font-size:15px}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="back" href="index.html">← กลับหน้าหลักรายวิชา</a>
+<h1>เฉลยแบบทดสอบก่อนเรียน</h1>
+<p>รายวิชา ED 28312 โปรแกรมคอมพิวเตอร์สำหรับครูคณิตศาสตร์ · 20 ข้อ · คำตอบที่ถูกกระจาย ก ข ค ง อย่างละ 5 ข้อ</p>
+<div class="grid" id="sum"></div>
+</div></header>
+<nav class="bar"><div class="wrap" id="nav"></div></nav>
+<main class="wrap" id="main"></main>
+<footer class="wrap">เฉลยแบบทดสอบก่อนเรียน ED 28312 · <a href="index.html" style="color:inherit">กลับหน้าหลักรายวิชา</a></footer>
+<script>
+window.MathJax={tex:{inlineMath:[['\\(','\\)']],processEnvironments:false},svg:{fontCache:'global'}};
+{
+const L='กขคง';
+const xl=(cols,rows)=>`<table class="xl"><tr><th></th>${cols.map(c=>`<th>${c}</th>`).join('')}</tr>${rows.map((r,i)=>`<tr><th>${i+1}</th>${r.map(c=>typeof c==='object'?`<td class="${c.c}">${c.v}</td>`:`<td>${c}</td>`).join('')}</tr>`).join('')}</table>`;
+const fx=f=>`<div class="fx"><i>fx</i><code>${f}</code></div>`;
+const hb=(rows)=>rows.map(([l,v,max,t])=>`<div class="hb"><span>${l}</span><div class="t"><i style="width:${v/max*100}%"></i></div><b>${t}</b></div>`).join('');
+const H=(n=0)=>({c:'h',v:n});
+const P=[
+ {t:'ส่วนที่ 1  Excel สำหรับครูและการวิเคราะห์ข้อสอบ',s:'สัปดาห์ที่ 2–5'},
+ {t:'ส่วนที่ 2  สื่อคณิตศาสตร์ด้วย AI, HTML และ GeoGebra',s:'สัปดาห์ที่ 6–9'},
+ {t:'ส่วนที่ 3  การเผยแพร่สื่อด้วย Git/GitHub Pages',s:'สัปดาห์ที่ 6–9'},
+ {t:'ส่วนที่ 4  คุณภาพเครื่องมือและสถิติด้วย jamovi',s:'สัปดาห์ที่ 10–12'},
+ {t:'ส่วนที่ 5  การพิมพ์เอกสารคณิตศาสตร์ด้วย LaTeX',s:'สัปดาห์ที่ 13–14'}];
+const Q=[
+{p:0,s:'เซลล์ A2 มีคะแนน 75 สูตร <code>=IFS(A2&gt;=80,"A",A2&gt;=70,"B",TRUE,"C")</code> ให้ผลลัพธ์ใด',o:['"A"','"B"','"C"','<code>#N/A</code>'],a:1,
+ w:'IFS ตรวจเงื่อนไขจากซ้ายไปขวา และหยุดที่เงื่อนไขแรกที่เป็นจริง 75 ไม่ถึง 80 แต่ถึง 70 จึงได้ "B" ส่วน TRUE ท้ายสูตรใช้เป็นกรณีอื่น ๆ ทั้งหมด',
+ f:()=>fx('=IFS(A2>=80,"A",A2>=70,"B",TRUE,"C")')+xl(['A','B'],[['คะแนน','เกรด'],['75',{c:'h',v:'B'}]])+`<div class="flow"><div class="n">75 ≥ 80 → "A"</div><div class="y">75 ≥ 70 → "B"</div><div class="n">TRUE → "C"</div></div>`,cap:'ตรวจเงื่อนไขทีละตัว หยุดที่ตัวแรกที่เป็นจริง'},
+{p:0,s:'รหัสนักเรียนอยู่คอลัมน์ A คะแนนอยู่คอลัมน์ C ต้องการหาคะแนนของรหัสในเซลล์ G2 ควรใช้สูตรใด',o:['<code>=XLOOKUP(G2,C:C,A:A)</code>','<code>=VLOOKUP(G2,A:A,3,FALSE)</code>','<code>=MATCH(G2,A:A,0)</code>','<code>=XLOOKUP(G2,A:A,C:C)</code>'],a:3,
+ w:'XLOOKUP(ค่าที่หา, คอลัมน์ที่ค้น, คอลัมน์ที่ส่งค่ากลับ) ข้อ ก สลับคอลัมน์ ข้อ ข ช่วง A:A มีคอลัมน์เดียว แต่ขอคอลัมน์ที่ 3 จึงได้ #REF! ข้อ ค ได้เลขลำดับแถว ไม่ใช่คะแนน',
+ f:()=>fx('=XLOOKUP(G2,A:A,C:C)')+xl(['A','B','C','…','G','H'],[['รหัส','ชื่อ','คะแนน','','รหัส','คะแนน'],[{c:'h',v:'6501'},'ก้อง',{c:'h',v:'18'},'',{c:'h',v:'6501'},{c:'h',v:'18'}],['6502','ข้าว','15','','',''],['6503','ฟ้า','12','','','']]),cap:'ค้นรหัส 6501 ในคอลัมน์ A แล้วดึงค่าจากคอลัมน์ C แถวเดียวกัน'},
+{p:0,s:'คอลัมน์ B คือห้อง คอลัมน์ C คือคะแนน ต้องการนับนักเรียนห้อง ม.2/1 ที่ได้ 50 คะแนนขึ้นไป ควรใช้สูตรใด',o:['<code>=COUNTIFS(B:B,"ม.2/1",C:C,"&gt;=50")</code>','<code>=COUNTIF(B:B,"ม.2/1",C:C,"&gt;=50")</code>','<code>=SUMIFS(C:C,B:B,"ม.2/1",C:C,"&gt;=50")</code>','<code>=COUNTIFS(B:B,"ม.2/1",C:C,&gt;=50)</code>'],a:0,
+ w:'COUNTIFS นับเมื่อทุกเงื่อนไขเป็นจริง COUNTIF รับได้เงื่อนไขเดียว SUMIFS รวมคะแนน ไม่ใช่นับคน และเงื่อนไข >=50 ต้องอยู่ในเครื่องหมายคำพูด',
+ f:()=>fx('=COUNTIFS(B:B,"ม.2/1",C:C,">=50")')+xl(['A','B','C'],[['ชื่อ','ห้อง','คะแนน'],[H('ก้อง'),H('ม.2/1'),H('62')],['ข้าว','ม.2/1','41'],['ฟ้า','ม.2/2','70'],[H('ดาว'),H('ม.2/1'),H('55')]])+`<div class="big">ผลลัพธ์ = 2</div>`,cap:'นับเฉพาะแถวที่ตรงทั้งสองเงื่อนไข (แถวสีเขียว)'},
+{p:0,s:'ข้อมูลคะแนน 200 แถว ต้องการสรุปค่าเฉลี่ยแยกตามห้องอย่างรวดเร็วโดยไม่เขียนสูตร ควรใช้เครื่องมือใด',o:['Conditional Formatting','Data Validation','PivotTable','Freeze Panes'],a:2,
+ w:'PivotTable จัดกลุ่มข้อมูลและคำนวณสรุป เช่น ค่าเฉลี่ย ผลรวม จำนวน ได้ด้วยการลากฟิลด์ ตัวเลือกอื่นใช้จัดรูปแบบ ควบคุมการกรอก หรือตรึงแถว',
+ f:()=>`<div class="two"><div>${xl(['ห้อง','คะแนน'],[['ม.2/1','62'],['ม.2/2','70'],['ม.2/1','41'],['…','…']])}<div class="cap">ข้อมูลดิบ 200 แถว</div></div><div>${xl(['ห้อง','ค่าเฉลี่ย'],[['ม.2/1',H('58.4')],['ม.2/2',H('61.2')],['ม.2/3',H('55.9')]])}<div class="cap">PivotTable</div></div></div>`,cap:'ลาก “ห้อง” ไปที่ Rows และ “คะแนน” ไปที่ Values แล้วเลือก Average (ตัวเลขเป็นตัวอย่าง)'},
+{p:0,s:'ข้อสอบข้อหนึ่งมีผู้สอบ 40 คน ตอบถูก 30 คน ค่าความยาก (p) ของข้อนี้เท่ากับเท่าใด',o:['0.25','0.30','0.75','1.33'],a:2,
+ w:'p = จำนวนผู้ตอบถูก ÷ จำนวนผู้สอบ = 30 ÷ 40 = 0.75 ค่า p อยู่ระหว่าง 0 ถึง 1 จึงไม่มีทางเป็น 1.33 ค่า 0.75 แปลว่าค่อนข้างง่าย แต่ยังอยู่ในช่วงที่นิยมใช้ 0.20–0.80',
+ f:()=>`<div class="big">p = 30/40 = 0.75</div>`+hb([['ตอบถูก',30,40,'30'],['ทั้งหมด',40,40,'40']])+`<svg viewBox="0 0 320 50" role="img" aria-label="แถบค่า p"><rect x="10" y="14" width="300" height="12" rx="6" fill="#d5e0e4"/><rect x="70" y="14" width="180" height="12" fill="#127a4a" opacity=".35"/><circle cx="235" cy="20" r="8" fill="#f2a541"/><text x="10" y="44" font-size="12">0 ยาก</text><text x="160" y="44" font-size="12" text-anchor="middle">ช่วง 0.20–0.80</text><text x="310" y="44" font-size="12" text-anchor="end">ง่าย 1</text></svg>`,cap:'จุดสีส้มคือ p = 0.75'},
+{p:0,s:'แบ่งกลุ่มสูงและกลุ่มต่ำกลุ่มละ 20 คน กลุ่มสูงตอบถูก 15 คน กลุ่มต่ำตอบถูก 5 คน ค่าอำนาจจำแนก (r) เท่ากับเท่าใด',o:['0.25','0.50','0.75','1.00'],a:1,
+ w:'r = (ถูกกลุ่มสูง − ถูกกลุ่มต่ำ) ÷ จำนวนคนในแต่ละกลุ่ม = (15 − 5) ÷ 20 = 0.50 ค่าตั้งแต่ 0.20 ขึ้นไปถือว่าจำแนกได้ ข้อนี้จำแนกได้ดี',
+ f:()=>hb([['กลุ่มสูง',15,20,'15/20'],['กลุ่มต่ำ',5,20,'5/20']])+`<div class="big">r = (15 − 5)/20 = 0.50</div>`,cap:'ยิ่งสองแถบต่างกันมาก ข้อสอบยิ่งแยกคนเก่งกับคนอ่อนได้ดี'},
+{p:1,s:'AI สร้างสื่อ HTML ที่ระบุว่า “ผลบวกมุมภายในของรูปหกเหลี่ยมเท่ากับ 540°” ครูควรทำอย่างไร',o:['ใช้ได้ทันที เพราะ AI ตรวจสอบเนื้อหาให้แล้ว','ถาม AI ซ้ำ ถ้าได้คำตอบเดิมก็ใช้ต่อได้','ลบเฉพาะตัวเลขออก แล้วใช้สื่อตามเดิม','ตรวจด้วยสูตร (n − 2) × 180° ซึ่งได้ 720° แล้วแก้ไขก่อนนำไปใช้'],a:3,
+ w:'540° เป็นผลบวกของรูปห้าเหลี่ยม รูปหกเหลี่ยมแบ่งจากจุดยอดเดียวได้ 4 สามเหลี่ยม จึงได้ 4 × 180° = 720° AI ตอบผิดได้แม้ถามซ้ำ ครูต้องตรวจเองทุกครั้ง',
+ f:()=>{const c=[[160,20],[256,75],[256,185],[160,240],[64,185],[64,75]],pt=c.map(p=>p.join(',')).join(' '),fl=['#f2a541','#127a4a','#0f4c5c','#b3261e'];
+  return `<svg viewBox="0 0 320 260" role="img" aria-label="หกเหลี่ยมแบ่งเป็น 4 สามเหลี่ยม">${[1,2,3,4].map(i=>`<polygon points="${c[0]} ${c[i]} ${c[i+1]}" fill="${fl[i-1]}" opacity=".28"/>`).join('')}<polygon points="${pt}" fill="none" stroke="currentColor" stroke-width="2"/>${[2,3,4].map(i=>`<line x1="160" y1="20" x2="${c[i][0]}" y2="${c[i][1]}" stroke="currentColor" stroke-dasharray="4 3"/>`).join('')}${[[205,120,'1'],[195,175,'2'],[130,175,'3'],[110,120,'4']].map(([x,y,t])=>`<text x="${x}" y="${y}" font-size="20" font-weight="700" text-anchor="middle">${t}</text>`).join('')}</svg><div class="big">(6 − 2) × 180° = 720°</div>`},cap:'หกเหลี่ยมแบ่งได้ 4 สามเหลี่ยม แต่ละรูปมีมุมรวม 180°'},
+{p:1,s:'แท็ก HTML ใดใช้แสดงหัวเรื่องขนาดใหญ่ที่สุดบนหน้าเว็บ',o:['<code>&lt;h1&gt;</code>','<code>&lt;head&gt;</code>','<code>&lt;title&gt;</code>','<code>&lt;h6&gt;</code>'],a:0,
+ w:'หัวเรื่องมี 6 ระดับ ตั้งแต่ &lt;h1&gt; (ใหญ่สุด) ถึง &lt;h6&gt; (เล็กสุด) ส่วน &lt;head&gt; เก็บข้อมูลของหน้า และ &lt;title&gt; คือชื่อบนแท็บเบราว์เซอร์ ทั้งสองไม่แสดงในเนื้อหา',
+ f:()=>`<div class="prev">${[1,2,3,4,5,6].map(i=>`<div><code>&lt;h${i}&gt;</code><h${i}>สมการกำลังสอง</h${i}></div>`).join('')}</div>`,cap:'ผลการแสดงผลจริงของแท็ก h1 ถึง h6'},
+{p:1,s:'ใน GeoGebra ถ้าต้องการให้นักเรียนสำรวจผลของค่า a ต่อกราฟ y = ax² ควรใช้เครื่องมือใด',o:['ช่องทำเครื่องหมาย (Check Box)','ตัวเลื่อน (Slider)','ปุ่ม (Button)','ข้อความ (Text)'],a:1,
+ w:'ตัวเลื่อนเปลี่ยนค่า a ได้ต่อเนื่อง กราฟจึงเปลี่ยนตามทันที นักเรียนเห็นว่า a > 0 กราฟหงาย a < 0 กราฟคว่ำ และ |a| ยิ่งมาก กราฟยิ่งแคบ ลองเลื่อนดูได้ทางขวา',
+ f:()=>`<svg id="par" viewBox="0 0 320 220" role="img" aria-label="กราฟ y = ax²"><line x1="0" y1="110" x2="320" y2="110" stroke="currentColor" opacity=".4"/><line x1="160" y1="0" x2="160" y2="220" stroke="currentColor" opacity=".4"/><path id="pp" fill="none" stroke="#f2a541" stroke-width="3"/></svg><label for="sa" class="big" id="la">a = 1.0</label><input id="sa" type="range" min="-3" max="3" step="0.1" value="1">`,cap:'ลองเลื่อนค่า a แบบเดียวกับ Slider ใน GeoGebra'},
+{p:1,s:'ไลบรารี JavaScript ใดนิยมใช้แสดงสูตรคณิตศาสตร์บนหน้าเว็บ',o:['Bootstrap','jQuery','MathJax','Chart.js'],a:2,
+ w:'MathJax แปลงโค้ด LaTeX ในหน้าเว็บให้เป็นสูตรที่สวยงาม Bootstrap ใช้จัดหน้า jQuery ช่วยเขียน JavaScript และ Chart.js ใช้วาดกราฟข้อมูล หน้านี้ก็ใช้ MathJax แสดงสูตร',
+ f:()=>`<div class="box"><h4>โค้ดที่เขียน</h4><code>x = \\frac{-b \\pm \\sqrt{b^2-4ac}}{2a}</code></div><div class="box y"><h4>MathJax แสดงผล</h4><div class="tex">\\(x=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}\\)</div></div>`,cap:'สูตรด้านล่างแสดงด้วย MathJax จริงในหน้านี้'},
+{p:2,s:'ต้องการเผยแพร่สื่อ HTML ผ่าน GitHub Pages ไฟล์หน้าแรกควรตั้งชื่อว่าอะไร',o:['main.html','home.htm','page1.html','index.html'],a:3,
+ w:'เมื่อเปิดที่อยู่ของเว็บไซต์ GitHub Pages จะหาไฟล์ index.html เป็นหน้าแรก ถ้าใช้ชื่ออื่น ผู้ใช้ต้องพิมพ์ชื่อไฟล์ต่อท้าย URL เอง',
+ f:()=>`<div class="box tree mono">📁 math-media<br>&nbsp;&nbsp;├─ <b style="color:var(--ok)">index.html</b> ← หน้าแรก<br>&nbsp;&nbsp;├─ quadratic.html<br>&nbsp;&nbsp;└─ images/</div><div class="flow"><div>somchai.github.io/math-media/</div><div>→</div><div class="y">เปิด index.html</div></div>`.replace('📁 ',''),cap:'โครงสร้างไฟล์ใน repository'},
+{p:2,s:'ผู้ใช้ GitHub ชื่อ somchai สร้าง repository ชื่อ math-media และเปิด GitHub Pages แล้ว URL ของเว็บไซต์คือข้อใด',o:['github.com/somchai/math-media','somchai.github.io/math-media','math-media.github.com/somchai','pages.github.com/somchai/math-media'],a:1,
+ w:'เว็บไซต์ของ repository มีรูปแบบ ชื่อผู้ใช้.github.io/ชื่อ-repository ส่วน github.com/somchai/math-media เป็นหน้าเก็บโค้ด ไม่ใช่หน้าเว็บที่นักเรียนเปิดดูสื่อ',
+ f:()=>`<div class="url"><span style="background:var(--okbg)">somchai</span><span>.github.io/</span><span style="background:#f2a54155">math-media</span><span>/</span></div><div class="lbl"><span>สีเขียว = ชื่อผู้ใช้</span><span>สีส้ม = ชื่อ repository</span></div><div class="two"><div class="box"><h4>github.com/somchai/math-media</h4>หน้าเก็บโค้ดและไฟล์</div><div class="box y"><h4>somchai.github.io/math-media</h4>หน้าเว็บสื่อที่เผยแพร่</div></div>`,cap:'ที่อยู่สองแบบนี้ใช้คนละหน้าที่'},
+{p:2,s:'ไฟล์ใด<b>ไม่ควร</b>อัปโหลดไว้ใน public repository',o:['ไฟล์ Excel ที่มีชื่อและคะแนนนักเรียน','ไฟล์ HTML ของสื่อการสอน','ไฟล์รูปภาพประกอบบทเรียน','ไฟล์ README อธิบายวิธีใช้สื่อ'],a:0,
+ w:'ทุกคนบนอินเทอร์เน็ตเปิดดู public repository ได้ และลบออกภายหลังก็อาจมีคนคัดลอกไปแล้ว ชื่อและคะแนนนักเรียนเป็นข้อมูลส่วนบุคคล ต้องไม่เผยแพร่ตาม พ.ร.บ.คุ้มครองข้อมูลส่วนบุคคล',
+ f:()=>`<div class="rows">${[['คะแนนนักเรียน.xlsx','ห้ามเผยแพร่',0],['index.html','เผยแพร่ได้',1],['images/graph.png','เผยแพร่ได้',1],['README.md','เผยแพร่ได้',1]].map(([n,t,k])=>`<div class="${k?'':'y'}" style="${k?'':'border-color:var(--bad);background:transparent'}"><code>${n}</code><b style="color:${k?'var(--ok)':'var(--bad)'}">${k?'✓':'✗'} ${t}</b></div>`).join('')}</div>`,cap:'ตรวจรายการไฟล์ทุกครั้งก่อนอัปโหลด'},
+{p:3,s:'แบบสอบถามมาตราส่วนประมาณค่า 5 ระดับ ควรใช้สถิติใดหาค่าความเชื่อมั่น',o:['KR-20','IOC','ค่าความยาก (p)','สัมประสิทธิ์แอลฟาของครอนบาค'],a:3,
+ w:'KR-20 ใช้กับข้อสอบที่ให้คะแนน 0 หรือ 1 เท่านั้น มาตราส่วนประมาณค่าให้คะแนน 1–5 จึงใช้แอลฟาของครอนบาค IOC ใช้ตรวจความตรงเชิงเนื้อหา และ p ใช้ดูความยากรายข้อ',
+ f:()=>`<div class="flow"><div>คะแนนแต่ละข้อเป็นแบบใด</div></div><div class="two"><div class="box"><h4>0 / 1 (ถูก–ผิด)</h4>ใช้ KR-20<br><small>เช่น แบบทดสอบชุดนี้</small></div><div class="box y"><h4>1 2 3 4 5 (ระดับ)</h4>ใช้แอลฟาของครอนบาค<br><small>เช่น แบบสอบถามความพึงพอใจ</small></div></div>`,cap:'เลือกสูตรจากลักษณะการให้คะแนน'},
+{p:3,s:'ผู้เชี่ยวชาญ 3 คน ประเมินความสอดคล้องของข้อสอบข้อหนึ่งเป็น +1, +1 และ 0 ค่า IOC และการตัดสินคือข้อใด (เกณฑ์ IOC ≥ 0.50)',o:['0.33 ตัดทิ้ง','0.67 ตัดทิ้ง','0.67 ใช้ได้','1.00 ใช้ได้'],a:2,
+ w:'IOC = ผลรวมคะแนนผู้เชี่ยวชาญ ÷ จำนวนผู้เชี่ยวชาญ = (1 + 1 + 0) ÷ 3 = 0.67 ซึ่งไม่น้อยกว่า 0.50 จึงใช้ได้',
+ f:()=>`<div class="chips">${[['คนที่ 1','+1'],['คนที่ 2','+1'],['คนที่ 3','0']].map(([a,b])=>`<div>${a}<b>${b}</b></div>`).join('')}</div><div class="big">IOC = 2/3 = 0.67</div><svg viewBox="0 0 320 56" role="img" aria-label="เกณฑ์ IOC"><rect x="10" y="14" width="150" height="12" fill="#b3261e" opacity=".3"/><rect x="160" y="14" width="150" height="12" fill="#127a4a" opacity=".35"/><line x1="160" y1="6" x2="160" y2="34" stroke="currentColor" stroke-width="2"/><circle cx="210" cy="20" r="8" fill="#f2a541"/><text x="10" y="48" font-size="12">0 ตัดทิ้ง</text><text x="160" y="48" font-size="12" text-anchor="middle">0.50</text><text x="310" y="48" font-size="12" text-anchor="end">ใช้ได้ 1</text></svg>`,cap:'จุดสีส้มอยู่ในช่วงใช้ได้'},
+{p:3,s:'ต้องการเปรียบเทียบคะแนนก่อนเรียนและหลังเรียนของนักเรียนกลุ่มเดียวกัน ควรใช้สถิติใด',o:['t-test แบบไม่อิสระ (Paired samples)','t-test แบบอิสระ (Independent samples)','One-way ANOVA','Chi-square'],a:0,
+ w:'คะแนนสองชุดมาจากคนเดียวกัน แต่ละคนจับคู่ก่อน–หลังได้ จึงเป็นกลุ่มไม่อิสระ ใน jamovi ใช้เมนู T-Tests → Paired Samples T-Test',
+ f:()=>`<div class="two"><div class="box y"><h4>Paired samples</h4>${['ก้อง','ข้าว','ฟ้า'].map(n=>`${n}: ก่อน → หลัง`).join('<br>')}<br><small>คนเดิม วัดสองครั้ง</small></div><div class="box"><h4>Independent samples</h4>ห้อง ม.2/1 กับ ห้อง ม.2/2<br><small>คนละกลุ่ม ไม่จับคู่</small></div></div>`,cap:'ข้อนี้เป็นกรณีด้านซ้าย'},
+{p:3,s:'ผลการทดสอบสมมติฐานได้ p-value = 0.003 ที่ระดับนัยสำคัญ .05 สรุปได้อย่างไร',o:['ยอมรับ H₀ คือไม่มีความแตกต่าง','ค่าเฉลี่ยสองกลุ่มต่างกัน 0.3%','ข้อมูลไม่เพียงพอ จึงสรุปไม่ได้','ปฏิเสธ H₀ คือแตกต่างอย่างมีนัยสำคัญ'],a:3,
+ w:'ถ้า p-value น้อยกว่า α ให้ปฏิเสธ H₀ ในที่นี้ 0.003 < 0.05 จึงสรุปว่าแตกต่างอย่างมีนัยสำคัญทางสถิติ p-value ไม่ใช่ขนาดของผลต่าง จึงอ่านเป็น 0.3% ไม่ได้',
+ f:()=>`<svg viewBox="0 0 320 70" role="img" aria-label="เปรียบเทียบ p-value กับ alpha"><rect x="10" y="20" width="60" height="14" fill="#127a4a" opacity=".35"/><rect x="70" y="20" width="240" height="14" fill="#d5e0e4"/><line x1="70" y1="10" x2="70" y2="44" stroke="currentColor" stroke-width="2"/><circle cx="14" cy="27" r="7" fill="#f2a541"/><text x="10" y="60" font-size="12">0</text><text x="70" y="60" font-size="12" text-anchor="middle">α = .05</text><text x="310" y="60" font-size="12" text-anchor="end">1</text><text x="40" y="14" font-size="11" text-anchor="middle">ปฏิเสธ H₀</text></svg><div class="big">0.003 &lt; 0.05 → ปฏิเสธ H₀</div>`,cap:'จุดสีส้ม (p = 0.003) อยู่ในช่วงปฏิเสธ H₀'},
+{p:4,s:'คำสั่ง LaTeX ใดแสดงเศษส่วน a/b ได้ถูกต้อง',o:['<code>\\frac{a}{b}</code>','<code>\\frac(a)(b)</code>','<code>\\div{a}{b}</code>','<code>\\fraction{a,b}</code>'],a:0,
+ w:'รูปแบบคือ \\frac{เศษ}{ส่วน} โดยใช้วงเล็บปีกกา { } ส่วน \\div ใช้แสดงเครื่องหมายหาร ÷ และ \\fraction ไม่มีใน LaTeX',
+ f:()=>`<div class="rows"><div class="y"><code>\\frac{a}{b}</code><span class="r">\\(\\frac{a}{b}\\)</span></div><div><code>\\frac{x+1}{x-2}</code><span class="r">\\(\\frac{x+1}{x-2}\\)</span></div><div><code>a \\div b</code><span class="r">\\(a \\div b\\)</span></div></div>`,cap:'โค้ด (ซ้าย) และผลที่แสดง (ขวา)'},
+{p:4,s:'โค้ดใดแสดง a ที่มีตัวห้อยเป็น n+1',o:['<code>$a_n+1$</code>','<code>$a^{n+1}$</code>','<code>$a_{n+1}$</code>','<code>$a(n+1)$</code>'],a:2,
+ w:'_ ทำให้ตัวถัดไปเป็นตัวห้อยเพียงตัวเดียว ถ้าตัวห้อยมีหลายตัวต้องครอบด้วย { } ส่วน ^ คือตัวยก',
+ f:()=>`<div class="rows">${[['$a_n+1$','a_n+1',0],['$a^{n+1}$','a^{n+1}',0],['$a_{n+1}$','a_{n+1}',1],['$a(n+1)$','a(n+1)',0]].map(([c,t,k])=>`<div class="${k?'y':''}"><code>${c}</code><span class="r">\\(${t}\\)</span></div>`).join('')}</div>`,cap:'ผลการแสดงผลของทั้ง 4 ตัวเลือก'},
+{p:4,s:'คำสั่ง <code>\\usepackage{amsmath}</code> ควรวางไว้ตำแหน่งใดของไฟล์ LaTeX',o:['ก่อน <code>\\documentclass</code>','ระหว่าง <code>\\documentclass</code> กับ <code>\\begin{document}</code>','หลัง <code>\\begin{document}</code>','หลัง <code>\\end{document}</code>'],a:1,
+ w:'ส่วนระหว่าง \\documentclass กับ \\begin{document} เรียกว่า preamble ใช้เรียกแพ็กเกจและตั้งค่าเอกสาร เนื้อหาอยู่ระหว่าง \\begin{document} กับ \\end{document}',
+ f:()=>`<div class="file"><div>\\documentclass{article}</div><div class="pre">\\usepackage{amsmath}<span class="tag">preamble</span></div><div class="pre">\\usepackage{graphicx}</div><div>\\begin{document}</div><div>&nbsp;&nbsp;เนื้อหา และสูตร \\( … \\)</div><div>\\end{document}</div></div>`.replace('\\( … \\)','$x^2$'),cap:'ส่วนสีเขียวคือ preamble'}
+];
+let n=0;
+document.getElementById('sum').innerHTML=Q.map((q,i)=>`<a href="#q${i+1}"><small>${i+1}</small><b>${L[q.a]}</b></a>`).join('');
+document.getElementById('nav').innerHTML=`<a href="index.html">🏠 หน้าหลัก</a>`+P.map((p,i)=>`<a href="#part${i+1}">ส่วนที่ ${i+1}</a>`).join('')+`<button id="tg" type="button">ซ่อนเฉลย</button>`;
+document.getElementById('main').innerHTML=P.map((p,pi)=>`<section class="part" id="part${pi+1}"><h2>${p.t.replace(/^ส่วนที่ \d\s+/,'')}</h2><p>ส่วนที่ ${pi+1} · ${p.s}</p>${Q.map((q,i)=>q.p!==pi?'':`<article class="q show" id="q${i+1}"><div><h3><span>${i+1}</span><em>${q.s}</em></h3><ol class="opt">${q.o.map((o,k)=>`<li class="${k===q.a?'ok':''}"><b>${L[k]}.</b>${o}</li>`).join('')}</ol><button class="reveal" type="button" data-i="${i+1}">แสดงเฉลยข้อนี้</button><div class="why"><b>เฉลย ${L[q.a]}</b> ${q.w}</div></div><div class="fig">${q.f()}<div class="cap">${q.cap}</div></div></article>`).join('')}</section>`).join('');
+const pp=document.getElementById('pp'),sa=document.getElementById('sa'),la=document.getElementById('la');
+const draw=()=>{const a=+sa.value;let d='';for(let x=-4;x<=4.001;x+=0.05){const y=a*x*x,px=160+x*36,py=110-y*36;d+=(d?'L':'M')+px.toFixed(1)+','+Math.max(-400,Math.min(620,py)).toFixed(1)}pp.setAttribute('d',d);la.textContent='a = '+a.toFixed(1)};
+sa.addEventListener('input',draw);draw();
+let hid=false;const tg=document.getElementById('tg');
+tg.addEventListener('click',()=>{hid=!hid;document.querySelectorAll('.q').forEach(e=>{e.classList.toggle('hide',hid);e.classList.toggle('show',!hid)});tg.textContent=hid?'แสดงเฉลยทั้งหมด':'ซ่อนเฉลย'});
+document.getElementById('main').addEventListener('click',e=>{const b=e.target.closest('.reveal');if(!b)return;const q=document.getElementById('q'+b.dataset.i);q.classList.remove('hide');q.classList.add('show')});
+}
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-svg.js"></script>
+</body>
+</html>
